@@ -1,9 +1,8 @@
-# Draft recipe for fdroiddata (https://gitlab.com/fdroid/fdroiddata).
-# Copy to metadata/de.ezchess.yml in a fork of fdroiddata and open a merge request.
 Categories:
   - Games
   - Science & Education
 License: GPL-3.0-only
+AuthorName: Erennkrb
 SourceCode: https://github.com/Erennkrb/ezchess
 IssueTracker: https://github.com/Erennkrb/ezchess/issues
 
@@ -13,19 +12,16 @@ RepoType: git
 Repo: https://github.com/Erennkrb/ezchess.git
 
 Builds:
-  - versionName: '0.1'
-    versionCode: 1
-    commit: v0.1
+  - versionName: 0.1.1
+    versionCode: 2
+    commit: a9a22ff001c1155197390dde6fa394010934a053
     subdir: app
-    sudo:
-      - apt-get update
-      - apt-get install -y curl
     gradle:
       - yes
+    prebuild: NDK=$$NDK$$ bash ../tools/build_stockfish.sh
     ndk: r27c
-    prebuild: cd .. && NDK=$$NDK$$ ./tools/build_stockfish.sh
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: '0.1'
-CurrentVersionCode: 1
+CurrentVersion: 0.1.1
+CurrentVersionCode: 2

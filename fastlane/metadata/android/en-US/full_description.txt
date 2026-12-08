@@ -1,4 +1,4 @@
-ezchess puts Stockfish on top of the chess app you have open.
+Tired of typing every move into an engine just to see where your game went wrong? ezchess is a tiny floating knight that puts Stockfish on top of the chess app you have open.
 
 It looks at your screen, finds the board, works out the position and draws arrows:
 <ul>
@@ -6,7 +6,16 @@ It looks at your screen, finds the board, works out the position and draws arrow
 <li><b>red</b>: the move your opponent will most likely play</li>
 </ul>
 
-No need to type moves into an engine to analyse a position. Everything runs on your phone: Stockfish is built in and the app needs no internet connection.
+<b>Features</b>
+<ul>
+<li>works with chess.com, lichess and other 2D chess apps, including textured boards (wood, marble, metal…)</li>
+<li>learns your exact piece set as soon as it sees a starting position</li>
+<li>works out whose turn it is, castling rights and en passant</li>
+<li>flicker-free arrows that never get in the way of the board reader</li>
+<li>real Stockfish built in, no internet needed, no ads, no tracking</li>
+</ul>
+
+<b>Controls:</b> tap the knight to pause, drag it anywhere, long-press to stop. Tap the score pill if it got whose turn it is wrong.
 
 <b>Fair play:</b> ezchess is meant for analysis, studying, puzzles and playing against bots. Do not use it in games against other people.
 

@@ -1,0 +1,1 @@
+Better board recognition for lichess and textured boards. Release builds are no longer signed with a debug key.

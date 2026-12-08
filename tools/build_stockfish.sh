@@ -30,4 +30,8 @@ build armv8
 build dotprod -march=armv8.2-a+dotprod -DUSE_NEON_DOTPROD
 mkdir -p "$ROOT/app/src/main/assets"
 NET=$(grep -o 'nn-[0-9a-f]*\.nnue' "$SRC/evaluate.h" | head -1)
-[ -f "$ROOT/app/src/main/assets/$NET" ] || curl -sL -o "$ROOT/app/src/main/assets/$NET" "https://tests.stockfishchess.org/api/nn/$NET"
+[ -f "$ROOT/app/src/main/assets/$NET" ] || curl -fsSL -o "$ROOT/app/src/main/assets/$NET" "https://tests.stockfishchess.org/api/nn/$NET"
+# Stockfish names each net after the start of its sha256, so the download can be verified without a stored hash
+WANT=${NET#nn-}; WANT=${WANT%.nnue}
+GOT=$(sha256sum "$ROOT/app/src/main/assets/$NET" | cut -c1-${#WANT})
+[ "$GOT" = "$WANT" ] || { echo "NNUE net checksum mismatch ($GOT != $WANT)" >&2; rm -f "$ROOT/app/src/main/assets/$NET"; exit 1; }

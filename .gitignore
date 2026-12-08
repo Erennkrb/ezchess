@@ -15,3 +15,6 @@ stockfish/stockfish-*
 
 # python caches
 __pycache__/
+
+# local Claude Code settings
+.claude/

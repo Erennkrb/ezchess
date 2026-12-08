@@ -38,6 +38,8 @@ The little pill at the top shows the evaluation, search depth and whose turn it 
 
 ## 🚀 Get it
 
+> **F-Droid:** submitted and waiting for approval ([merge request](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/61280)). Until then, grab the APK from GitHub.
+
 1. Grab the APK from the [latest release](https://github.com/Erennkrb/ezchess/releases/latest)
 2. Install it (your phone will ask you to allow installs from your browser/file manager)
 3. Open ezchess → **Start overlay** → allow "display over other apps" and screen sharing

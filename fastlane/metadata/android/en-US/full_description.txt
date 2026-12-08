@@ -1,0 +1,13 @@
+ezchess puts Stockfish on top of the chess app you have open.
+
+It looks at your screen, finds the board, works out the position and draws arrows:
+<ul>
+<li><b>green</b>: the best move for you</li>
+<li><b>red</b>: the move your opponent will most likely play</li>
+</ul>
+
+No need to type moves into an engine to analyse a position. Everything runs on your phone: Stockfish is built in and the app needs no internet connection.
+
+<b>Fair play:</b> ezchess is meant for analysis, studying, puzzles and playing against bots. Do not use it in games against other people.
+
+Requires an arm64 device. Uses Android's screen-capture permission to see the board and the "display over other apps" permission for the arrows.

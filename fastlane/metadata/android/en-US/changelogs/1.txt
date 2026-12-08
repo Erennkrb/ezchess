@@ -1,0 +1,1 @@
+First release: board detection, piece reading for chess.com and lichess piece sets, Stockfish arrows without flicker.
